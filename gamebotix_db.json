@@ -1,0 +1,575 @@
+{
+  "users": [
+    {
+      "id": "admin-1",
+      "fullName": "GameBotix Administrator",
+      "username": "admin",
+      "email": "admin@gamebotix.com",
+      "passwordHash": "admin123",
+      "profilePicture": "https://api.dicebear.com/7.x/bottts/svg?seed=admin",
+      "role": "admin",
+      "score": 995,
+      "wins": 10,
+      "losses": 1,
+      "status": "offline",
+      "lastLogin": "2026-07-05T17:21:36.671Z",
+      "createdAt": "2026-07-01T12:05:14.828Z",
+      "isBanned": false
+    },
+    {
+      "id": "user-cpu",
+      "fullName": "GameBotix CPU",
+      "username": "botix_cpu",
+      "email": "cpu@gamebotix.com",
+      "passwordHash": "cpu123",
+      "profilePicture": "https://api.dicebear.com/7.x/bottts/svg?seed=cpu",
+      "role": "user",
+      "score": 500,
+      "wins": 15,
+      "losses": 15,
+      "status": "online",
+      "lastLogin": "2026-07-01T12:05:14.828Z",
+      "createdAt": "2026-07-01T12:05:14.828Z",
+      "isBanned": false
+    },
+    {
+      "id": "player-1",
+      "fullName": "Pro Gaming Star",
+      "username": "pro_gamer",
+      "email": "pro@gamebotix.com",
+      "passwordHash": "player123",
+      "profilePicture": "https://api.dicebear.com/7.x/avataaars/svg?seed=pro",
+      "role": "user",
+      "score": 1591,
+      "wins": 35,
+      "losses": 21,
+      "status": "offline",
+      "lastLogin": "2026-07-05T15:23:12.514Z",
+      "createdAt": "2026-07-01T12:05:14.828Z",
+      "isBanned": false
+    },
+    {
+      "id": "user-1782919553829",
+      "fullName": "preetipattan",
+      "username": "preetipattan",
+      "email": "preetipattan07@gmail.com",
+      "passwordHash": "Preeti@123",
+      "profilePicture": "https://api.dicebear.com/7.x/avataaars/svg?seed=preetipattan",
+      "role": "user",
+      "score": 195,
+      "wins": 1,
+      "losses": 1,
+      "status": "online",
+      "lastLogin": "2026-07-05T17:26:05.364Z",
+      "createdAt": "2026-07-01T15:25:53.829Z",
+      "isBanned": false
+    }
+  ],
+  "chatRooms": [
+    {
+      "id": "room-1782919805018",
+      "type": "direct",
+      "userIds": [
+        "player-1",
+        "user-1782919553829"
+      ],
+      "lastMessage": "hello",
+      "updatedAt": "2026-07-01T15:30:52.615Z"
+    },
+    {
+      "id": "room-1783272259784",
+      "type": "direct",
+      "userIds": [
+        "admin-1",
+        "user-1782919553829"
+      ],
+      "lastMessage": "No messages yet",
+      "updatedAt": "2026-07-05T17:24:19.784Z"
+    }
+  ],
+  "messages": [
+    {
+      "id": "msg-1782919818187",
+      "roomId": "room-1782919805018",
+      "senderId": "player-1",
+      "text": "hi",
+      "isRead": true,
+      "createdAt": "2026-07-01T15:30:18.187Z"
+    },
+    {
+      "id": "msg-1782919852615",
+      "roomId": "room-1782919805018",
+      "senderId": "user-1782919553829",
+      "text": "hello",
+      "isRead": true,
+      "createdAt": "2026-07-01T15:30:52.615Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "notif-1782911635287-0.08799401617061475",
+      "recipientId": "player-1",
+      "senderId": "system",
+      "type": "achievement",
+      "title": "Achievement Unlocked! 🏆",
+      "content": "You unlocked the achievement: Elite Player (Reach 1000 rating points!)",
+      "status": "read",
+      "createdAt": "2026-07-01T13:13:55.287Z"
+    },
+    {
+      "id": "notif-1782919620382-0.07151636388709615",
+      "recipientId": "user-1782919553829",
+      "senderId": "system",
+      "type": "achievement",
+      "title": "Achievement Unlocked! 🏆",
+      "content": "You unlocked the achievement: First Step (Play your first game!)",
+      "status": "read",
+      "createdAt": "2026-07-01T15:27:00.382Z"
+    },
+    {
+      "id": "notif-1782919707940",
+      "recipientId": "player-1",
+      "senderId": "user-1782919553829",
+      "type": "game_invite",
+      "title": "Player Joined! 🕹️",
+      "content": "preetipattan joined your Tic Tac Toe lobby!",
+      "status": "read",
+      "createdAt": "2026-07-01T15:28:27.940Z"
+    },
+    {
+      "id": "notif-1782919818187",
+      "recipientId": "user-1782919553829",
+      "senderId": "player-1",
+      "type": "message",
+      "title": "New message from pro_gamer",
+      "content": "hi",
+      "status": "read",
+      "createdAt": "2026-07-01T15:30:18.187Z"
+    },
+    {
+      "id": "notif-1782919852615",
+      "recipientId": "player-1",
+      "senderId": "user-1782919553829",
+      "type": "message",
+      "title": "New message from preetipattan",
+      "content": "hello",
+      "status": "read",
+      "createdAt": "2026-07-01T15:30:52.615Z"
+    }
+  ],
+  "matches": [
+    {
+      "id": "m-1",
+      "gameType": "snake",
+      "playerIds": [
+        "player-1"
+      ],
+      "playerNames": [
+        "Pro Gaming Star"
+      ],
+      "winnerId": "player-1",
+      "scores": {
+        "player-1": 250
+      },
+      "createdAt": "2026-06-30T12:05:14.828Z"
+    },
+    {
+      "id": "m-2",
+      "gameType": "quiz",
+      "playerIds": [
+        "player-1"
+      ],
+      "playerNames": [
+        "Pro Gaming Star"
+      ],
+      "winnerId": "player-1",
+      "scores": {
+        "player-1": 90
+      },
+      "createdAt": "2026-07-01T00:05:14.828Z"
+    },
+    {
+      "id": "match-1782911635287",
+      "gameType": "snake",
+      "playerIds": [
+        "player-1"
+      ],
+      "playerNames": [
+        "pro_gamer"
+      ],
+      "winnerId": "AI",
+      "scores": {
+        "pro_gamer": 0
+      },
+      "createdAt": "2026-07-01T13:13:55.287Z"
+    },
+    {
+      "id": "match-1782911650281",
+      "gameType": "snake",
+      "playerIds": [
+        "player-1"
+      ],
+      "playerNames": [
+        "pro_gamer"
+      ],
+      "winnerId": "AI",
+      "scores": {
+        "pro_gamer": 0
+      },
+      "createdAt": "2026-07-01T13:14:10.281Z"
+    },
+    {
+      "id": "match-1782911687051",
+      "gameType": "snake",
+      "playerIds": [
+        "player-1"
+      ],
+      "playerNames": [
+        "pro_gamer"
+      ],
+      "winnerId": "AI",
+      "scores": {
+        "pro_gamer": 0
+      },
+      "createdAt": "2026-07-01T13:14:47.051Z"
+    },
+    {
+      "id": "match-1782911903121",
+      "gameType": "snake",
+      "playerIds": [
+        "player-1"
+      ],
+      "playerNames": [
+        "pro_gamer"
+      ],
+      "winnerId": "player-1",
+      "scores": {
+        "pro_gamer": 80
+      },
+      "createdAt": "2026-07-01T13:18:23.121Z"
+    },
+    {
+      "id": "match-1782911940988",
+      "gameType": "snake",
+      "playerIds": [
+        "player-1"
+      ],
+      "playerNames": [
+        "pro_gamer"
+      ],
+      "winnerId": "AI",
+      "scores": {
+        "pro_gamer": 0
+      },
+      "createdAt": "2026-07-01T13:19:00.988Z"
+    },
+    {
+      "id": "match-1782912237849",
+      "gameType": "snake",
+      "playerIds": [
+        "player-1"
+      ],
+      "playerNames": [
+        "pro_gamer"
+      ],
+      "winnerId": "AI",
+      "scores": {
+        "pro_gamer": 0
+      },
+      "createdAt": "2026-07-01T13:23:57.849Z"
+    },
+    {
+      "id": "match-1782915159052",
+      "gameType": "quiz",
+      "playerIds": [
+        "player-1"
+      ],
+      "playerNames": [
+        "pro_gamer"
+      ],
+      "winnerId": "player-1",
+      "scores": {
+        "pro_gamer": 60
+      },
+      "createdAt": "2026-07-01T14:12:39.052Z"
+    },
+    {
+      "id": "match-1782917397922",
+      "gameType": "snake",
+      "playerIds": [
+        "player-1"
+      ],
+      "playerNames": [
+        "pro_gamer"
+      ],
+      "winnerId": "AI",
+      "scores": {
+        "pro_gamer": 0
+      },
+      "createdAt": "2026-07-01T14:49:57.922Z"
+    },
+    {
+      "id": "match-1782917432999",
+      "gameType": "snake",
+      "playerIds": [
+        "player-1"
+      ],
+      "playerNames": [
+        "pro_gamer"
+      ],
+      "winnerId": "AI",
+      "scores": {
+        "pro_gamer": 0
+      },
+      "createdAt": "2026-07-01T14:50:32.999Z"
+    },
+    {
+      "id": "match-1782919620382",
+      "gameType": "snake",
+      "playerIds": [
+        "user-1782919553829"
+      ],
+      "playerNames": [
+        "preetipattan"
+      ],
+      "winnerId": "AI",
+      "scores": {
+        "preetipattan": 0
+      },
+      "createdAt": "2026-07-01T15:27:00.382Z"
+    },
+    {
+      "id": "match-1782919769538",
+      "gameType": "tictactoe",
+      "playerIds": [
+        "player-1",
+        "user-1782919553829"
+      ],
+      "playerNames": [
+        "pro_gamer",
+        "preetipattan"
+      ],
+      "winnerId": "user-1782919553829",
+      "scores": {},
+      "createdAt": "2026-07-01T15:29:29.538Z"
+    },
+    {
+      "id": "match-1783265001102",
+      "gameType": "snake",
+      "playerIds": [
+        "player-1"
+      ],
+      "playerNames": [
+        "pro_gamer"
+      ],
+      "winnerId": "AI",
+      "scores": {
+        "pro_gamer": 0
+      },
+      "createdAt": "2026-07-05T15:23:21.102Z"
+    },
+    {
+      "id": "match-1783265087745",
+      "gameType": "guess",
+      "playerIds": [
+        "player-1"
+      ],
+      "playerNames": [
+        "pro_gamer"
+      ],
+      "winnerId": "player-1",
+      "scores": {
+        "pro_gamer": 16
+      },
+      "createdAt": "2026-07-05T15:24:47.745Z"
+    },
+    {
+      "id": "match-1783271903440",
+      "gameType": "snake",
+      "playerIds": [
+        "admin-1"
+      ],
+      "playerNames": [
+        "admin"
+      ],
+      "winnerId": "AI",
+      "scores": {
+        "admin": 0
+      },
+      "createdAt": "2026-07-05T17:18:23.440Z"
+    }
+  ],
+  "gameRooms": [
+    {
+      "id": "g-room-1782912351571",
+      "gameType": "tictactoe",
+      "hostId": "player-1",
+      "hostName": "pro_gamer",
+      "guestId": "user-1782919553829",
+      "guestName": "preetipattan",
+      "status": "finished",
+      "state": {
+        "board": [
+          "X",
+          "O",
+          "X",
+          "",
+          "O",
+          "",
+          "X",
+          "O",
+          ""
+        ],
+        "movesCount": 6
+      },
+      "turn": "user-1782919553829",
+      "winnerId": "user-1782919553829",
+      "createdAt": "2026-07-01T13:25:51.571Z",
+      "updatedAt": "2026-07-01T15:29:50.288Z"
+    }
+  ],
+  "aiHistory": [
+    {
+      "id": "ai-1782917284320",
+      "userId": "player-1",
+      "message": "What are the rules of classic Snake Arena?",
+      "response": "🤖 **[GameBotix Knowledge Assistant]**\n\n🐍 **Snake Game Rules:**\n- Control the snake using Arrow Keys or WASD.\n- Eat food particles (represented by glowing gems) to grow in length and increase your score.\n- Avoid crashing into the screen walls or your own tail!\n- Speed increases slightly as you score more points.",
+      "createdAt": "2026-07-01T14:48:04.320Z"
+    }
+  ],
+  "posts": [
+    {
+      "id": "post-1",
+      "userId": "player-1",
+      "username": "pro_gamer",
+      "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=pro",
+      "caption": "Just set a personal best of 250 points on the Snake module! Precision turning is fully optimized. Bring on the challenger leaderboard nodes! 🐍🔥🎮",
+      "gameTag": "snake",
+      "imageUrl": "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=80",
+      "likes": [
+        "user-cpu",
+        "user-1782919553829"
+      ],
+      "comments": [
+        {
+          "id": "comment-1",
+          "userId": "user-cpu",
+          "username": "botix_cpu",
+          "userAvatar": "https://api.dicebear.com/7.x/bottts/svg?seed=cpu",
+          "text": "Impressive execution vector, pilot. Processing snake metrics...",
+          "createdAt": "2026-07-01T10:05:14.828Z"
+        }
+      ],
+      "createdAt": "2026-07-01T08:05:14.828Z"
+    },
+    {
+      "id": "post-2",
+      "userId": "user-cpu",
+      "username": "botix_cpu",
+      "userAvatar": "https://api.dicebear.com/7.x/bottts/svg?seed=cpu",
+      "caption": "Tactical telemetry analysis: Tic-Tac-Toe center cell capture rates correlate with a 74.2% increase in success vectors. Run center control routines immediately. 🤖📐📊",
+      "gameTag": "tictactoe",
+      "imageUrl": "https://images.unsplash.com/photo-1611195974226-a6a9be9dd763?auto=format&fit=crop&w=800&q=80",
+      "likes": [
+        "player-1"
+      ],
+      "comments": [
+        {
+          "id": "comment-2",
+          "userId": "player-1",
+          "username": "pro_gamer",
+          "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=pro",
+          "text": "Confirmed! Center-control wins games.",
+          "createdAt": "2026-07-01T11:05:14.828Z"
+        }
+      ],
+      "createdAt": "2026-07-01T04:05:14.828Z"
+    },
+    {
+      "id": "post-1782920449403",
+      "userId": "player-1",
+      "username": "pro_gamer",
+      "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=pro",
+      "caption": "this is my first post",
+      "imageUrl": "/uploads/file-1782920416218-566352867.jpg",
+      "mediaType": "image",
+      "likes": [
+        "user-1782919553829",
+        "player-1"
+      ],
+      "comments": [],
+      "createdAt": "2026-07-01T15:40:49.403Z"
+    }
+  ],
+  "stories": [
+    {
+      "id": "story-1",
+      "userId": "player-1",
+      "username": "pro_gamer",
+      "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=pro",
+      "type": "text",
+      "content": "Operational Status: Active. Synthesizing Tic Tac Toe lobby tactics. Prepare for the challenge! ⚡🏆",
+      "backgroundColor": "bg-slate-900 border-brand-cyan/40",
+      "createdAt": "2026-07-01T12:05:14.828Z"
+    },
+    {
+      "id": "story-2",
+      "userId": "user-cpu",
+      "username": "botix_cpu",
+      "userAvatar": "https://api.dicebear.com/7.x/bottts/svg?seed=cpu",
+      "type": "image",
+      "content": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=500&q=80",
+      "createdAt": "2026-07-01T10:35:14.828Z"
+    },
+    {
+      "id": "story-1782917058202",
+      "userId": "player-1",
+      "username": "pro_gamer",
+      "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=pro",
+      "type": "image",
+      "content": "https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=600&q=80",
+      "backgroundColor": "bg-slate-900 border-brand-cyan/25",
+      "createdAt": "2026-07-01T14:44:18.202Z"
+    },
+    {
+      "id": "story-1782917107763",
+      "userId": "player-1",
+      "username": "pro_gamer",
+      "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=pro",
+      "type": "image",
+      "content": "https://images.unsplash.com/photo-1538481199705-c710c4e965fc?auto=format&fit=crop&w=600&q=80",
+      "backgroundColor": "bg-slate-900 border-brand-cyan/25",
+      "createdAt": "2026-07-01T14:45:07.763Z"
+    }
+  ],
+  "reels": [
+    {
+      "id": "reel-1",
+      "userId": "player-1",
+      "username": "pro_gamer",
+      "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=pro",
+      "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
+      "title": "Beating my own Snake Arena high score in style! 🐍✨ Check out these clean turns!",
+      "likes": [
+        "user-cpu"
+      ],
+      "views": 245,
+      "createdAt": "2026-07-01T09:45:37.686Z",
+      "gameTag": "snake"
+    },
+    {
+      "id": "reel-2",
+      "userId": "user-cpu",
+      "username": "botix_cpu",
+      "userAvatar": "https://api.dicebear.com/7.x/bottts/svg?seed=cpu",
+      "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4",
+      "title": "Arcade memories... Playing absolute retro Tic Tac Toe with 100% computational efficiency! 🕹️🧠",
+      "likes": [
+        "player-1"
+      ],
+      "views": 189,
+      "createdAt": "2026-07-01T02:45:37.686Z",
+      "gameTag": "tictactoe"
+    }
+  ]
+}

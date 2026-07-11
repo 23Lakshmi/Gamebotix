@@ -1,0 +1,145 @@
+{
+  "entities": {
+    "User": {
+      "title": "User Profile",
+      "description": "User account details, settings, and stats",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string" },
+        "fullName": { "type": "string" },
+        "username": { "type": "string" },
+        "email": { "type": "string" },
+        "profilePicture": { "type": "string" },
+        "role": { "type": "string", "enum": ["user", "admin"] },
+        "wins": { "type": "number" },
+        "losses": { "type": "number" },
+        "score": { "type": "number" },
+        "status": { "type": "string", "enum": ["online", "offline"] },
+        "lastActive": { "type": "string", "format": "date-time" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "username", "email", "role"]
+    },
+    "ChatRoom": {
+      "title": "Chat Room",
+      "description": "A direct message or group chat",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "type": { "type": "string", "enum": ["direct", "group"] },
+        "userIds": { "type": "array" },
+        "lastMessage": { "type": "string" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "type", "userIds"]
+    },
+    "Message": {
+      "title": "Message",
+      "description": "A single message in a chat room",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "chatId": { "type": "string" },
+        "senderId": { "type": "string" },
+        "text": { "type": "string" },
+        "isRead": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "chatId", "senderId", "text", "createdAt"]
+    },
+    "Notification": {
+      "title": "Notification",
+      "description": "Real-time user notification",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "recipientId": { "type": "string" },
+        "senderId": { "type": "string" },
+        "type": { "type": "string", "enum": ["friend_request", "message", "game_invite", "achievement"] },
+        "title": { "type": "string" },
+        "content": { "type": "string" },
+        "status": { "type": "string", "enum": ["unread", "read"] },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "recipientId", "type", "title", "content", "status", "createdAt"]
+    },
+    "MatchHistory": {
+      "title": "Match History",
+      "description": "Completed game play record",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "gameType": { "type": "string" },
+        "playerIds": { "type": "array" },
+        "playerNames": { "type": "array" },
+        "winnerId": { "type": "string" },
+        "scores": { "type": "object" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "gameType", "playerIds", "winnerId", "createdAt"]
+    },
+    "GameRoom": {
+      "title": "Game Room",
+      "description": "Active multiplayer game room and state",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "gameType": { "type": "string" },
+        "hostId": { "type": "string" },
+        "hostName": { "type": "string" },
+        "guestId": { "type": "string" },
+        "guestName": { "type": "string" },
+        "status": { "type": "string", "enum": ["waiting", "playing", "finished"] },
+        "state": { "type": "object" },
+        "turn": { "type": "string" },
+        "winnerId": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "gameType", "hostId", "status", "createdAt"]
+    },
+    "AIHistory": {
+      "title": "AI Conversation History",
+      "description": "Log of user conversations with the GameBotix AI Assistant",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "userId": { "type": "string" },
+        "message": { "type": "string" },
+        "response": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "userId", "message", "response", "createdAt"]
+    }
+  },
+  "firestore": {
+    "users/{userId}": {
+      "schema": "User",
+      "description": "User profiles"
+    },
+    "chat_rooms/{roomId}": {
+      "schema": "ChatRoom",
+      "description": "Active messaging threads"
+    },
+    "chat_rooms/{roomId}/messages/{messageId}": {
+      "schema": "Message",
+      "description": "Messages inside specific chat rooms"
+    },
+    "notifications/{notificationId}": {
+      "schema": "Notification",
+      "description": "User notifications"
+    },
+    "matches/{matchId}": {
+      "schema": "MatchHistory",
+      "description": "Match score records"
+    },
+    "game_rooms/{roomId}": {
+      "schema": "GameRoom",
+      "description": "Lobbies and games currently active"
+    },
+    "ai_history/{historyId}": {
+      "schema": "AIHistory",
+      "description": "AI Assistant conversational logs"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "GameBotix",
+  "description": "A comprehensive full-stack gaming platform featuring real-time multiplayer, direct chats, an AI gaming assistant, an Instagram-style gaming social feed with 24-hour stories, leaderboards, and personalized recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
